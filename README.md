@@ -70,6 +70,12 @@ const { problems } = compare(templateText, envText, { allowExtra: true });
 
 `npm test` runs 11 tests with Node's built-in runner: the parser, every rule, the options, the command line's exit codes, and a check that no report or output ever contains a value.
 
+## Video
+
+A 5-minute walkthrough on the Explained by Kamran channel (goes public on 15 December 2026): what `.env` and `.env.example` are, real runs of the tool on sample files with fake values, `--strict` and `--json`, and what it cannot do.
+
+https://www.youtube.com/watch?v=4T3vWoQkIro
+
 ## License
 
 MIT
