@@ -1,0 +1,13 @@
+{
+  "name": "env-gap",
+  "version": "0.1.0",
+  "description": "Compare a .env file with .env.example: missing, empty, placeholder, extra and duplicate keys. Never prints values. No dependencies.",
+  "license": "MIT",
+  "bin": { "env-gap": "bin/env-gap.js" },
+  "main": "lib/envgap.js",
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["dotenv", "env", "env-example", "cli", "ci", "config"],
+  "repository": { "type": "git", "url": "git+https://github.com/gitwithkamran/env-gap.git" }
+}
